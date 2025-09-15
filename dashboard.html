@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard 009</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      font-family: 'Roboto', sans-serif;
+    }
+
+    h2 {
+      color: rgb(106, 106, 106);
+      padding-left: 80px;
+      padding-top: 80px;
+    }
+
+    .metric-card {
+      border: none;
+      border-radius: 4px;
+      box-shadow: 0 2px 6px rgba(35, 31, 31, 0.364);
+      padding: 20px;
+      position: relative;
+      overflow: hidden;
+      background: #fff;
+      height: 110px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .row.row-cols-5 .col:nth-child(n+6) .metric-card {
+      height: 140px;
+    }
+
+    .metric-card h6 {
+      font-size: 13px;
+      font-weight: 400;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+    }
+
+    .metric-card .value {
+      font-size: 20px;
+      font-weight: 500;
+      color: #333;
+    }
+
+    .value-with-bar {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .value-with-bar .progress {
+      flex: 1;
+      height: 6px;
+    }
+
+    .border-left {
+      border-left: 5px solid;
+    }
+
+    .border-blue {
+      border-color: #0e5ba8;
+    }
+
+    .border-green {
+      border-color: #14d57b;
+    }
+
+    .border-yellow {
+      border-color: #ffe417;
+    }
+
+    .border-tosca {
+      border-color: #17c3b2;
+    }
+
+    .border-red {
+      border-color: #c50a1d;
+    }
+
+    .border-blue h6 {
+      color: #0e5ba8;
+    }
+
+    .border-green h6 {
+      color: #14d57b;
+    }
+
+    .border-yellow h6 {
+      color: #c9b600;
+    }
+
+    .border-tosca h6 {
+      color: #17c3b2;
+    }
+
+    .border-red h6 {
+      color: #c50a1d;
+    }
+  </style>
+</head>
+
+<body>
+  <h2>Smart Farming</h2>
+  <div class="container py-4">
+    <div class="row row-cols-5 g-3">
+  
+      <div class="col">
+        <div class="metric-card border-left border-blue">
+          <h6>KELEMBABAN (RH)</h6>
+          <div class="value">54 %</div>
+        </div>
+      </div>
+  
+      <div class="col">
+        <div class="metric-card border-left border-green">
+          <h6>TDS</h6>
+          <div class="value">400 ppm</div>
+        </div>
+      </div>
+  
+      <div class="col">
+        <div class="metric-card border-left border-tosca">
+          <h6>KEKERUHAN (TURBID)</h6>
+          <div class="value-with-bar">
+            <div class="value">18 NTU</div>
+            <div class="progress">
+              <div class="progress-bar bg-info" role="progressbar" style="width: 30%;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+  
+      <div class="col">
+        <div class="metric-card border-left border-yellow">
+          <h6>TEMPERATUR AIR (WTEMP)</h6>
+          <div class="value">25 C</div>
+        </div>
+      </div>
+  
+      <div class="col">
+        <div class="metric-card border-left border-red">
+          <h6>ALIRAN AIR (WFLOW)</h6>
+          <div class="value">34</div>
+        </div>
+      </div>
+  
+      <div class="col">
+        <div class="metric-card border-left border-blue">
+          <h6>OKSIGEN TERLARUT<br>(DISS OXYGEN)</h6>
+          <div class="value">10 ppm</div>
+        </div>
+      </div>
+  
+      <div class="col">
+        <div class="metric-card border-left border-green">
+          <h6>INTENSITAS CAHAYA (LUX)</h6>
+          <div class="value">100 Lux</div>
+        </div>
+      </div>
+  
+      <div class="col">
+        <div class="metric-card border-left border-tosca">
+          <h6>TEMPERATUR UDARA (AMTEMP)</h6>
+          <div class="value-with-bar">
+            <div class="value">34 C</div>
+            <div class="progress">
+              <div class="progress-bar bg-info" role="progressbar" style="width: 60%;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+  
+      <div class="col">
+        <div class="metric-card border-left border-yellow">
+          <h6>EC</h6>
+          <div class="value">2</div>
+        </div>
+      </div>
+  
+      <div class="col">
+        <div class="metric-card border-left border-red">
+          <h6>PH</h6>
+          <div class="value">7.1</div>
+        </div>
+      </div>
+  
+    </div>
+  </div>  
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
